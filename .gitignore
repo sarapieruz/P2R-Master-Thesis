@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Data and generated artifacts are never part of the public release
+data/
+outputs/
+*.nc
+*.pkl
+*.xlsx
+*.xls
+
+# Python and Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environments and local configuration
+.env
+.env.*
